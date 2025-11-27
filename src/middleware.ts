@@ -10,5 +10,5 @@ export async function middleware(request: NextRequest) {
 }
  
 export const config = {
-matcher: ["/dashboard", "/flow", "/api/chat","/api/auth/subscription/cancel","/api/credit","/api/image","/api/extract-website","/api/generate","/api/parse-doc","/api/parse-pdf","/api/transcribe-audio","/api/tts","/api/user","/api/youtube-transcript","/api/credit/get-credit","/api/credit/update-credit"], // Specify the routes the middleware applies to
+matcher: [ "/api/chat","/api/auth/subscription/cancel","/api/credit","/api/user","/api/credit/get-credit","/api/credit/update-credit"], // Specify the routes the middleware applies to
 };
